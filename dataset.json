@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "85 kg",
+      "goal": "Muscle recovery and strength gains from weightlifting",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan spans exactly 1 day with 4-5 meals",
+      "Protein distributed across all meals (minimum 25g per meal)",
+      "Pre and post-workout meals included with appropriate timing",
+      "Macro ratios support muscle recovery (approximately 30% protein, 40% carbs, 30% fat)"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) focusing on muscle recovery and protein distribution across meals, verifying appropriate macro ratios and meal timing around workouts"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "72 kg",
+      "goal": "High-intensity cycling training with optimal endurance performance",
+      "restrictions": "Vegetarian, tree nut allergy"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus snacks in a single day format",
+      "All meals are vegetarian and completely nut-free with no tree nut ingredients",
+      "Provides adequate carbohydrates and protein to support cycling performance and recovery",
+      "Plan is concise and practical to prepare/execute"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific athlete (swimmer or cyclist) with dietary restrictions (vegetarian, nut allergy), confirming the plan remains nutritionally complete while accommodating constraints and performance needs"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "68 kg",
+      "goal": "Marathon training with carbohydrate-loading for race day preparation",
+      "restrictions": "Lactose intolerant, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan contains 4-5 meals distributed throughout the day with adequate spacing for digestion before training",
+      "Total daily caloric intake meets or exceeds 3,000 calories with carbohydrates comprising 55-65% of total calories",
+      "All meals and snacks are lactose-free and nut-free while maintaining nutritional balance",
+      "Plan is presented in a compact, easy-to-read format suitable for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-performance endurance athlete (marathon runner) requiring high caloric intake and carbohydrate-loading, ensuring the meal plan balances energy needs with digestive considerations for training"
+  }
+]

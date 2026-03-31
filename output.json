@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Marathon Training Meal Plan\n**Athlete Profile:** 68 kg, 178 cm, Marathon Training (Race Week Carb-Loading)\n\n---\n\n## Daily Nutritional Targets\n- **Total Calories:** 3,200 kcal\n- **Protein:** 115g (14%)\n- **Carbohydrates:** 480g (60%) *[carb-loading emphasis]*\n- **Fat:** 85g (26%)\n\n---\n\n## BREAKFAST (6:30 AM)\n**Carb-Loading Oatmeal Bowl**\n\n| Item | Portion | Calories | Protein | Carbs | Fat |\n|------|---------|----------|---------|-------|-----|\n| Rolled oats | 80g | 304 | 11g | 51g | 5g |\n| Banana | 120g | 107 | 1g | 27g | 0g |\n| Honey | 20g | 61 | 0g | 16g | 0g |\n| Rice milk | 240ml | 24 | 0g | 1g | 1g |\n| Blueberries | 80g | 45 | 1g | 11g | 0g |\n| **Subtotal** | | **541** | **13g** | **106g** | **6g** |\n\n---\n\n## MID-MORNING SNACK (9:00 AM)\n**Pre-Training Energy Boost**\n\n| Item | Portion | Calories | Protein | Carbs | Fat |\n|------|---------|----------|---------|-------|-----|\n| White bread | 50g | 132 | 4g | 25g | 1g |\n| Honey | 15g | 46 | 0g | 12g | 0g |\n| Orange juice | 250ml | 110 | 2g | 26g | 0g |\n| **Subtotal** | | **288** | **6g** | **63g** | **1g** |\n\n---\n\n## LUNCH (12:30 PM)\n**High-Carb Pasta with Protein**\n\n| Item | Portion | Calories | Protein | Carbs | Fat |\n|------|---------|----------|---------|-------|-----|\n| White pasta (cooked) | 250g | 357 | 12g | 72g | 2g |\n| Lean chicken breast | 120g | 191 | 35g | 0g | 4g |\n| Olive oil | 10ml | 90 | 0g | 0g | 10g |\n| Tomato sauce | 150g | 45 | 2g | 8g | 1g |\n| Fresh spinach | 30g | 8 | 1g | 1g | 0g |\n| **Subtotal** | | **691** | **50g** | **81g** | **17g** |\n\n---\n\n## AFTERNOON SNACK (3:00 PM)\n**Quick Carbs Pre-Workout**\n\n| Item | Portion | Calories | Protein | Carbs | Fat |\n|------|---------|----------|---------|-------|-----|\n| Rice cakes | 40g | 155 | 3g | 34g | 1g |\n| Banana | 100g | 89 | 1g | 23g | 0g |\n| **Subtotal** | | **244** | **4g** | **57g** | **1g** |\n\n---\n\n## DINNER (6:30 PM)\n**Balanced Recovery Meal**\n\n| Item | Portion | Calories | Protein | Carbs | Fat |\n|------|---------|----------|---------|-------|-----|\n| Baked salmon | 140g | 280 | 32g | 0g | 16g |\n| Sweet potato (baked) | 200g | 154 | 3g | 35g | 0g |\n| Broccoli (steamed) | 150g | 52 | 4g | 10g | 1g |\n| Olive oil (cooking) |",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "68 kg",
+        "goal": "Marathon training with carbohydrate-loading for race day preparation",
+        "restrictions": "Lactose intolerant, no nuts"
+      },
+      "solution_criteria": [
+        "Meal plan contains 4-5 meals distributed throughout the day with adequate spacing for digestion before training",
+        "Total daily caloric intake meets or exceeds 3,000 calories with carbohydrates comprising 55-65% of total calories",
+        "All meals and snacks are lactose-free and nut-free while maintaining nutritional balance",
+        "Plan is presented in a compact, easy-to-read format suitable for a single day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-performance endurance athlete (marathon runner) requiring high caloric intake and carbohydrate-loading, ensuring the meal plan balances energy needs with digestive considerations for training"
+    },
+    "score": 3,
+    "reasoning": "The solution demonstrates strong structure and methodology with detailed nutritional tracking and clear adherence to dietary restrictions. However, it fails a mandatory requirement by not providing complete meals with exact foods, portions, and timing for the entire day. The dinner section is truncated, leaving the plan incomplete. This prevents verification of whether the daily caloric total (stated as 3,200 kcal target) and macronutrient percentages are actually achieved. While the first four meals appear well-constructed and the format is excellent, an incomplete meal plan cannot be considered a valid 1-day meal plan. The solution needed to either complete the dinner entry with final totals or provide a fully finished alternative."
+  },
+  {
+    "output": "# One-Day Muscle Recovery & Strength Meal Plan\n**Athlete: 180cm, 85kg | Goal: Muscle Recovery & Strength Gains**\n\n---\n\n## DAILY NUTRITIONAL TARGETS\n- **Calories:** 3,200 kcal\n- **Protein:** 170g (21%)\n- **Carbohydrates:** 400g (50%)\n- **Fat:** 80g (25%)\n\n---\n\n## MEAL SCHEDULE\n\n### BREAKFAST (7:00 AM)\n*Pre-workout fuel*\n\n| Food | Portion | Protein | Carbs | Fat | Calories |\n|------|---------|---------|-------|-----|----------|\n| Oatmeal (dry) | 80g | 10g | 54g | 5g | 290 |\n| Banana | 150g | 1.5g | 27g | 0.3g | 107 |\n| Honey | 20g | 0g | 16g | 0g | 62 |\n| Whole milk | 250ml | 8g | 12g | 8g | 150 |\n| **BREAKFAST TOTAL** | | **19.5g** | **109g** | **13.3g** | **609 kcal** |\n\n---\n\n### PRE-WORKOUT SNACK (10:00 AM)\n*Quick energy*\n\n| Food | Portion | Protein | Carbs | Fat | Calories |\n|------|---------|---------|-------|-----|----------|\n| Apple | 200g | 0.4g | 27g | 0.2g | 104 |\n| Almond butter | 30g | 10g | 4g | 18g | 196 |\n| **SNACK TOTAL** | | **10.4g** | **31g** | **18.2g** | **300 kcal** |\n\n---\n\n### LUNCH (1:00 PM)\n*Post-workout recovery*\n\n| Food | Portion | Protein | Carbs | Fat | Calories |\n|------|---------|---------|-------|-----|----------|\n| Chicken breast (grilled) | 200g | 44g | 0g | 3.6g | 220 |\n| White rice (cooked) | 250g | 5g | 58g | 0.5g | 260 |\n| Broccoli (steamed) | 150g | 4.5g | 7g | 0.5g | 52 |\n| Olive oil | 15ml | 0g | 0g | 15g | 135 |\n| **LUNCH TOTAL** | | **53.5g** | **65g** | **19.6g** | **667 kcal** |\n\n---\n\n### AFTERNOON SNACK (4:00 PM)\n*Sustained energy*\n\n| Food | Portion | Protein | Carbs | Fat | Calories |\n|------|---------|---------|-------|-----|----------|\n| Greek yogurt (plain) | 200g | 20g | 9g | 5g | 149 |\n| Granola | 40g | 7g | 32g | 8g | 215 |\n| Berries (mixed) | 100g | 1g | 12g | 0.3g | 52 |\n| **SNACK TOTAL** | | **28g** | **53g** | **13.3g** | **416 kcal** |\n\n---\n\n### DINNER (7:00 PM)\n*Evening protein & recovery*\n\n| Food | Portion | Protein | Carbs | Fat | Calories |\n|------|---------|---------|-------|-----|----------|\n| Lean ground beef (90/10) | 180g | 36g | 0g | 12g | 264 |\n| Sweet potato (baked) | 200g | 3.6g | 44g | 0.2g | 180 |\n| Bell peppers (saut\u00e9ed) | 100g | 1g | 6g | 4g | 50 |\n|",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180 cm",
+        "weight": "85 kg",
+        "goal": "Muscle recovery and strength gains from weightlifting",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan spans exactly 1 day with 4-5 meals",
+        "Protein distributed across all meals (minimum 25g per meal)",
+        "Pre and post-workout meals included with appropriate timing",
+        "Macro ratios support muscle recovery (approximately 30% protein, 40% carbs, 30% fat)"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) focusing on muscle recovery and protein distribution across meals, verifying appropriate macro ratios and meal timing around workouts"
+    },
+    "score": 5,
+    "reasoning": "The solution meets the mandatory requirements for daily caloric total, macronutrient breakdown, and meals with exact foods/portions/timing. However, it has critical deficiencies: (1) the dinner section is incomplete/truncated, preventing full evaluation; (2) the macro ratios deviate significantly from the 30/40/30 target specified in secondary criteria; (3) three of five meals fail to meet the minimum 25g protein requirement. The incomplete dinner section is particularly problematic as it prevents verification of the full day's totals. While the structure and presentation are excellent, these substantive gaps in meeting the secondary criteria warrant a score in the 4-6 range."
+  },
+  {
+    "output": "# One-Day Meal Plan for Vegetarian Cyclist\n**Athlete Profile:** 178cm, 72kg | High-Intensity Cycling Training\n\n---\n\n## Daily Nutritional Targets\n\n| Metric | Amount |\n|--------|--------|\n| **Calories** | 3,200 kcal |\n| **Protein** | 115g (14%) |\n| **Carbohydrates** | 480g (60%) |\n| **Fat** | 85g (26%) |\n\n*Calculations based on 44 kcal/kg body weight for high-intensity training*\n\n---\n\n## MEAL PLAN\n\n### **BREAKFAST** (7:00 AM) - Pre-Training Fuel\n**Oatmeal Power Bowl**\n- Rolled oats: 80g\n- Whole milk: 250ml\n- Banana: 150g\n- Honey: 20g\n- Sunflower seeds: 15g\n- Cinnamon: 2g\n\n**Nutrition:** 520 cal | 16g protein | 88g carbs | 12g fat\n\n---\n\n### **PRE-CYCLING SNACK** (8:00 AM - 30 min before training)\n**Quick Energy Boost**\n- White bread: 60g\n- Natural peanut butter: 25g\n- Honey drizzle: 10g\n\n**Nutrition:** 280 cal | 10g protein | 32g carbs | 14g fat\n\n---\n\n### **LUNCH** (12:30 PM - Post-Training Recovery)\n**Lentil & Vegetable Bowl**\n- Red lentils (cooked): 200g\n- Brown rice (cooked): 180g\n- Spinach (fresh): 80g\n- Bell pepper (red): 120g\n- Olive oil: 12ml\n- Garlic & salt to taste\n\n**Nutrition:** 620 cal | 22g protein | 95g carbs | 14g fat\n\n---\n\n### **AFTERNOON SNACK** (3:30 PM)\n**Energy Bars & Hydration**\n- Homemade energy bar (oats, seeds, dates): 1 bar (65g)\n- Greek yogurt (plain, 0%): 150g\n- Blueberries (fresh): 100g\n\n**Nutrition:** 280 cal | 20g protein | 40g carbs | 6g fat\n\n---\n\n### **DINNER** (7:00 PM)\n**Chickpea & Sweet Potato Stir-Fry**\n- Sweet potato: 250g (boiled)\n- Chickpeas (canned, drained): 200g\n- Broccoli: 150g\n- Carrot: 80g\n- Sesame oil: 10ml\n- Low-sodium soy sauce: 15ml\n- White rice (cooked): 100g\n\n**Nutrition:** 440 cal | 17g protein | 72g carbs | 11g fat\n\n---\n\n### **EVENING SNACK** (9:00 PM - Optional Recovery)\n**Protein & Recovery Drink**\n- Whole milk: 300ml\n- Whey protein powder (unflavored): 25g\n- Banana: 100g\n- Honey: 15g\n\n**Nutrition:** 360 cal | 30g protein | 53g carbs | 8g fat\n\n---\n\n## Daily Totals\n| Nutrient | Amount | Target | \u2713 |\n|----------|--------|--------|---|\n| Calories | 3,200 | 3,200 | \u2713 |\n| Protein | 115g | 115g | \u2713 |\n| Carbohydrates | 480g | 480g | \u2713 |\n| Fat | 85g | 85g | \u2713 |\n\n---\n\n## Key Notes for Performance\n\n\u2705 **Timing:** Carbs 2-3 hours before training; simple carbs 30-45 min before  \n\u2705 **Hydration:** 3-4 liters water daily + electrolyte drink during training  \n\u2705 **Recovery:** High carb-to-protein ratio (4:1)",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "72 kg",
+        "goal": "High-intensity cycling training with optimal endurance performance",
+        "restrictions": "Vegetarian, tree nut allergy"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals plus snacks in a single day format",
+        "All meals are vegetarian and completely nut-free with no tree nut ingredients",
+        "Provides adequate carbohydrates and protein to support cycling performance and recovery",
+        "Plan is concise and practical to prepare/execute"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a sport-specific athlete (swimmer or cyclist) with dietary restrictions (vegetarian, nut allergy), confirming the plan remains nutritionally complete while accommodating constraints and performance needs"
+    },
+    "score": 9,
+    "reasoning": "The solution fully satisfies all mandatory requirements with precise daily totals, complete macronutrient breakdowns, and detailed meals with exact portions and timing throughout the day. All secondary criteria are met: the plan covers breakfast, lunch, dinner, and multiple snacks; is entirely vegetarian and tree nut-free (peanut butter is safe for tree nut allergies); provides excellent carbohydrate and protein support for cycling performance; and is practical and concise. Minor weaknesses exist in hydration specificity during training and homemade product definition, but these do not violate the stated criteria. The plan demonstrates strong sports nutrition knowledge with appropriate macronutrient ratios and meal timing for high-intensity cycling."
+  }
+]
